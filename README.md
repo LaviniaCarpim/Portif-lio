@@ -2,6 +2,9 @@
 ## Portfólio – PTECH 
 Lavínia Aparecida Carpim de Souza 3°DS  Fatec
 
+## Palestras
+
+
 ## Tema: “Criatividade e Inovação: Um Desafio Constante” com Eduardo Von, certificado pela empresa Itix.
 Descrição: Com essa palestra aprendemos que hoje em dia, ser criativo e inovador não é mais um diferencial, é essencial. Com tanta coisa nova surgindo o tempo todo, quem não acompanha o ritmo fica para trás rapidinho. O mercado está sempre em busca de soluções diferentes e eficientes, então quem consegue se adaptar e trazer ideias novas, mesmo quando o cenário está complicado, sai na frente.
 
@@ -163,8 +166,9 @@ Palestrante: Guilherme Rodrigues Mattos.
 
 ## Certificados 40 horas
 
-[AIFundamentalsLanguageandVisioninAI_Badge20261019-21-v888k7](https://raw.githubusercontent.com/Lavii0606/Portif-lio/main/AIFundamentalsLanguageandVisioninAI_Badge20261019-21-v888k7.png)
+IBM AI Fundamentals Language and Visionin AI
+![AIFundamentalsLanguageandVisioninAI_Badge20261019-21-v888k7](https://raw.githubusercontent.com/Lavii0606/Portif-lio/main/AIFundamentalsLanguageandVisioninAI_Badge20261019-21-v888k7.png)
 
 
-
-[Jornada_Criatividade_e_Inovação](https://raw.githubusercontent.com/Lavii0606/Portif-lio/main/Jornada_Criatividade_e_Inovac%C3%A3o_[AMS_2026]___Etec_Fernando_Prestes-Certificado__Criatividade_e_Inovac%C3%A3o_4398.png)
+JORNADA CRIATIVIDADE E INOVAÇÃO
+![Jornada_Criatividade_e_Inovação](https://raw.githubusercontent.com/Lavii0606/Portif-lio/main/Jornada_Criatividade_e_Inovac%C3%A3o_[AMS_2026]___Etec_Fernando_Prestes-Certificado__Criatividade_e_Inovac%C3%A3o_4398.png)

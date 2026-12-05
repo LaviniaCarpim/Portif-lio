@@ -94,75 +94,317 @@ Descrição: A palestra falou sobre o desenvolvimento Low Code, que é uma forma
 
 ![Print 9](https://raw.githubusercontent.com/Lavii0606/Portif-lio/main/print9.png)
 
-
+<br>
 ## Palestra: “Capricho: skill cada vez mais rara”
 Palestrante: Luiz Milagres.
 
 24/09/2024.
-
+<br>
 ## Palestra: “Encontro com estagiários da ITIX.”
 Palestrantes: estagiários da ITIX.
 
 
-
+<br>
 ## Tema: “Preparando-se para o amanhã: da ETEC/FATEC para o mundo”. Live por Flávia Freitas.
 Descrição: A Live foi sobre como sair da formação técnica e se preparar para o mercado de trabalho. A ETEC e a FATEC fornecem uma base, mas é importante saber aplicar o conhecimento na prática. Discutiram sobre como usar o aprendizado para se destacar no mercado e quais habilidades são úteis para se preparar para uma carreira em um mercado tão dinâmico. Foi entregue um relatório sobre essa Live para a coordenação. 
 
 17/10/24
 
+<br>
 
 ## Palestra: "A revolução da Web3 e propriedade digital.”
 Palestrante: Caio Mattos. 
 
 05/09/2024.
 
+<br>
 
 ## Palestra: “Desafios do primeiro emprego em TI e como superá-los”
 Palestrante: Tiago Baldo (Eduzz)
 
 10/04/2025.
 
+<br>
 
 ## Bate-papo Tech ITIX – “Carreira e Suporte na Prática”  
 Palestrantes: Matheus Dias, Tamires, Matheus Jorge, Raissa (ITIX)  
 
 16/04/2025.
 
+<br>
 
 ## Palestra: “LinkedIn e Marca Pessoal para Profissionais de TI”  
 Palestrante: Representante da EDUZZ  
 
 23/04/2025.
 
+<br>
 
 ## Palestra: “Inteligência Artificial”. 
 Palestrante: Professor Dilenardo Piva Júnior. 
 
 12/05/2025.
 
+<br>
 
 ## Palestra: "Empreendedorismo e Inovação na Tecnologia."
 Palestrante: Luciana Ogusco. (Eduzz)
 
 13/05/2025.
 
+<br>
 
 ## Palestra: "Produtividade e Organização no Dia a Dia. "
 Palestrante: Representante Eduzz. 
 
 20/08/2025.
 
+<br>
 
 ## Palestra: “Treinamento de banco de dados."
 Palestrante: Andrea Maria Fieri, Raissa Brito Miranda e Rafael Santos. (Itix) 
 
 27/08/2025.
 
+<br>
 
 ## Palestra: “Segurança de informação e Cibersegurança.”
 Palestrante: Guilherme Rodrigues Mattos.
 
 03/09/2025.
+
+
+
+<br><br><br>
+# Semana Paulo Freire:
+
+## Tema: "Empregabilidade, Trabalho e Saúde Mental"
+alunas da UNIP
+
+04/05/2026.
+
+<br>
+
+## Tema: "Saúde Mental"
+Palestrante: Sr. Inelson
+
+05/05/2026.
+
+<br>
+
+## Tema: "Empregabilidade, Trabalho e Saúde Mental" 
+alunas da UNIP
+
+06/05/2026.
+
+<br>
+
+## Palestra: "PAULO FREIRE"
+Palestrante: PROFESSOR DE HISTÓRIA FLAVIO
+
+07/05/2026.
+
+<br>
+
+## Palestra "EXPERIÊNCIA COM IC 
+Palestrantes: Maria Eduarda, Matheus Elizir e Bruno
+
+08/05/2026
+
+<br>
+
+##Tema da palestra: Analista de Suporte na Prática: Como é trabalhar como analista de suporte.
+Palestra com Tamires Martins e Matheus Jorge da Silva.
+
+10/06/2026.
+
+
+
+<br><br><br>
+
+# Semana AMS
+
+## Palestra: ITIX
+3DS Acolhida/ Intercâmbio Cultural 
+
+10/08/2026.
+
+<br>
+
+## Projetos FEETEPS, IOCHPE ETC
+Palestrante: Salmeron
+
+11/08/2026.
+
+<br>
+
+## Palestra: Tegra
+
+12/08/2026
+
+
+
+<br><br><br>
+# Semana de Tecnologia: 
+
+## 05/10/2026: palestras:
+
+<br>
+
+## Trajetoria da Segaflix
+Palestrante: Osvaldo Rocha Segatelli
+Coord. de Seg. da Informação e Infraestrutura
+
+<br>
+
+## IA em todo lugar: pensar ainda é necessário?
+Palestrante: Adriano Silva
+Arquiteto de Software
+
+<br>
+
+## Ciência de Dados em Seguros: como usamos IA na tomada de decisão
+Palestrante: Camille Kamimura
+Engenheira de Machine Learning
+
+<br>
+
+## Como Empreender com Inovação em Novos Mercado
+Palestrante: João Arruda
+Fundador da Liconic Technology
+
+<br><br>
+
+## 06/10/2026: palestras:
+
+<br>
+
+## Vale do Silício: O Código Invisível da Inovação
+Palestrante: Cynthia Michels
+Fundadora da Área 56 Inovação
+
+<br>
+
+## O Futuro da Automação Comercial
+Palestrante: Daniel Almeida
+Fundador do Projeto ACBr
+
+<br>
+
+## Tendências do mercado na era da IA
+Palestrante: Guilherme Bastos
+CEO da Tegra
+
+<br>
+
+## Experiências de uma estagiária
+Palestrante: Isadora Correa
+Meu Cliente / Luminis
+
+<br>
+
+## Maratona de Programação na FATEC
+Palestrante: Gabriel Ramalho e Caique Lima
+
+<br><br>
+
+## 07/10/2026 palestras:
+
+<br>
+
+## A IA não vai esperar por você: onde você está colocando sua energia?
+Palestrante: Willian Polis
+CEO Destrava Educação
+
+<br>
+
+## Princípios da Computação Quântica
+Palestrante: Mauro Andreassa
+Fundador da Big Learning
+
+<br>
+
+## Aprenda a jogar ou fracasse
+Palestrante: Enrico Meira
+Fundador da MDP Negócios Digitais
+
+<br>
+
+## Sucesso não é uma linha reta, do erro ao acerto: as escolhas que constroem uma trajetória
+Palestrante: Jefferson Lunardon
+CEO da Jr Uniformes
+
+<br>
+
+## O Programa SER CPS - Acolher é a Escuta Ativa Pedagógica 
+Palestrante: Mazé Cardoso
+Professora universitária
+
+<br><br>
+
+## 08/10/2026 palestras: 
+
+<br>
+
+## IA e Computação Quântica: que futuro estamos programando?
+Palestrante: Bruno Aguilar
+Professor Universitário
+
+<br>
+
+## Como Networking e Eventos Impulsionam uma Carreira em Tecnologia
+Palestrante: Sophia Marcelino
+Analista Comercial na Tegra
+
+<br>
+
+## Inteligência Artificial e Tecnologias Quânticas
+Palestrante: Eloi Chad
+Q-Bits Brasil
+
+<br>
+
+## Como a IA transformou nosso negócio
+Palestrante: Rafael Muscari
+Fundador da BeeFood
+
+<br><br>
+
+## 09/10/2026 palestras:
+
+<br>
+
+## Branding e Performance: quando a marca encontra o algoritmo
+Palestrante: Gustavo Pino e Felipe
+
+<br>
+
+## A era do “uma pessoa + IA”
+Palestrante: Sidney Vieira
+CEO SMART Soluções Corporativas
+
+<br>
+
+## De “ex fatecano” para Co-Founder de empresa
+Palestrante: Higor Silva
+Co-Fundador da Hiware Tecnologia
+
+<br>
+
+## De aluno perdido a contratado - o que eu queria ter ouvido quando estava no seu lugar
+Palestrante: Bruno Frota
+OOBIT
+
+
+
+<br><br><br>
+
+# Visite 
+13 e 14 de outubro de 2026
+
+
+
+<br><br><br>
 
 ## Certificados 40 horas
 

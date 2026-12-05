@@ -1,6 +1,6 @@
 # Portifólio
 ## Portfólio – PTECH 
-Lavínia Aparecida Carpim de Souza 2°DS  Fatec
+Lavínia Aparecida Carpim de Souza 3°DS  Fatec
 
 ## Tema: “Criatividade e Inovação: Um Desafio Constante” com Eduardo Von, certificado pela empresa Itix.
 Descrição: Com essa palestra aprendemos que hoje em dia, ser criativo e inovador não é mais um diferencial, é essencial. Com tanta coisa nova surgindo o tempo todo, quem não acompanha o ritmo fica para trás rapidinho. O mercado está sempre em busca de soluções diferentes e eficientes, então quem consegue se adaptar e trazer ideias novas, mesmo quando o cenário está complicado, sai na frente.
